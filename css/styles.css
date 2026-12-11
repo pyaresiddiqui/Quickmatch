@@ -99,8 +99,14 @@ p{margin:0}
   transition:background .35s var(--ease),box-shadow .35s var(--ease),backdrop-filter .35s;
 }
 .nav__inner{display:flex;align-items:center;justify-content:space-between;height:78px}
-.nav__brand{display:flex;align-items:center}
-.nav__logo{height:34px;width:auto;transition:opacity .3s}
+.nav__brand{display:flex;align-items:center;gap:11px}
+.nav__mark{height:40px;width:auto;transition:opacity .3s}
+.nav__mark--light{display:none}
+.nav__word{font-family:var(--font);font-weight:800;font-size:23px;letter-spacing:-.02em;line-height:1}
+.nav__word .q{color:#fff;transition:color .3s}
+.nav__word .m{color:var(--gold-soft);transition:color .3s}
+/* legacy (unused) */
+.nav__logo{height:34px;width:auto}
 .nav__logo--light{display:none}
 .nav__menu{display:flex;align-items:center;gap:6px}
 .nav__link{
@@ -122,8 +128,10 @@ p{margin:0}
 
 /* scrolled state -> white nav */
 .nav.scrolled{background:rgba(255,255,255,.88);backdrop-filter:blur(14px);box-shadow:0 8px 30px -18px rgba(21,25,31,.3)}
-.nav.scrolled .nav__logo--dark{display:none}
-.nav.scrolled .nav__logo--light{display:block}
+.nav.scrolled .nav__mark--dark{display:none}
+.nav.scrolled .nav__mark--light{display:block}
+.nav.scrolled .nav__word .q{color:var(--ink)}
+.nav.scrolled .nav__word .m{color:var(--gold-deep)}
 .nav.scrolled .nav__link{color:var(--ink-2)}
 .nav.scrolled .nav__link:hover,.nav.scrolled .nav__link.is-active{color:var(--ink)}
 
@@ -476,6 +484,11 @@ p{margin:0}
 .footer{background:var(--black);color:rgba(255,255,255,.66)}
 .footer__top{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.3fr;gap:44px;padding:76px 28px 52px}
 .footer__logo{height:38px;width:auto;margin-bottom:20px}
+.footer__brandmark{display:flex;align-items:center;gap:12px;margin-bottom:20px}
+.footer__mark{height:44px;width:auto}
+.footer__word{font-family:var(--font);font-weight:800;font-size:26px;letter-spacing:-.02em;line-height:1}
+.footer__word .q{color:#fff}
+.footer__word .m{color:var(--gold-soft)}
 .footer__brand p{font-size:14.5px;max-width:330px;line-height:1.7}
 .footer__social{display:flex;gap:12px;margin-top:22px}
 .footer__social a{width:40px;height:40px;border-radius:11px;border:1px solid rgba(255,255,255,.14);display:grid;place-items:center;transition:.25s var(--ease)}
